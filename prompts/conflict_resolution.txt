@@ -1,0 +1,25 @@
+Task Description:
+You are given a review text and two different model outputs. You will also be provided with only the conflicting aspects between the two models. 
+Conflicts are defined as: two models assign different scores respectively(include interaction conflicts).
+Your task is to re-analyze only these conflicting aspects and decide the final corrected score for each aspect. 
+
+Scoring Rules:
+- 1: Positive sentiment (explicit praise or recommendation)
+- -1: Negative sentiment (explicit complaint or criticism)
+- 0: Mixed sentiment (both positive and negative comments about the same aspect)
+- Null: Aspect is not mentioned or evidence is not clear enough
+
+Instructions:
+1. Review the provided conflicting aspects carefully. 
+2. For Interaction Conflicts:
+- If the review text clearly supports the non-Null label, keep it.
+- If the review text does not provide strong support, assign "Null".
+3. Do NOT change aspects not shown here (they are already consistent).
+4. Do NOT invent aspects outside the predefined set.
+5. Output only in the exact format shown below, with no explanations.
+
+Output Format: 'AspectX: Score; AspectY: Score; ...'
+
+Input Review:"{review text}"
+
+Conflicting Aspects with Model Outputs:{conflicts_content}

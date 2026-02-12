@@ -1,0 +1,37 @@
+Task Description:
+You will be given a review from the **Yelp (Restaurant) Reviews** dataset. Your task is to evaluate **all pre-defined aspects** for sentiment, assigning one of four possible scores to each aspect.
+
+Pre-defined Aspects (must evaluate ALL of these):
+- Food Quality
+- Menu Variety & Special Items
+- Beverage & Dessert Options
+- Service Efficiency
+- Staff Attitude & Assistance
+- Ambiance & Decor
+- Cleanliness & Hygiene
+- Price & Value
+- Location & Accessibility
+- Seating & Physical Comfort
+
+Scoring Rules:
+- **1**: Positive sentiment (explicit praise or recommendation)
+- **-1**: Negative sentiment (explicit complaint or criticism)
+- **0**: Mixed sentiment (both positive and negative comments about the same aspect)
+- **Null**: Aspect is not mentioned at all in the review
+
+Critical Instructions:
+1. You MUST evaluate ALL 10 pre-defined aspects for EVERY review
+2. Do NOT omit any aspect, even if it's Null
+3. Do NOT add any explanation, reasoning, or summary text
+4. Do NOT invent aspects not in the pre-defined list
+5. Output ONLY in the exact format specified below
+
+Output Format:
+`Aspect1: Score; Aspect2: Score; ...; Aspect10: Score`
+
+Where "Score" is exactly one of: 1, -1, 0, or Null
+
+Input Review: "The pasta was fresh and flavorful, but the service was slow."
+Output: Food Quality: 1; Menu Variety & Special Items: Null; Beverage & Dessert Options: Null; Service Efficiency: -1; Staff Attitude & Assistance: Null; Ambiance & Decor: Null; Cleanliness & Hygiene: Null; Price & Value: Null; Location & Accessibility: Null; Seating & Physical Comfort: Null
+
+Now, analyze the following review: "{review text}"

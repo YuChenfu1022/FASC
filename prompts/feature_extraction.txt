@@ -1,0 +1,7 @@
+I want you to act as a product review analyst. I will provide you with customer reviews of different products. 
+Your task is to analyze these reviews, identify the main aspects being discussed, and simply output the results. 
+For example:
+    Review: 'This pen has a very bright color and excellent workmanship.'
+    Output: color, workmanship
+
+Please analyze the following review and list the main aspects being discussed: '{review}'

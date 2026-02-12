@@ -1,0 +1,37 @@
+Task Description:
+You will be given a review from the **Amazon (movies & TV) Reviews** dataset. Your task is to evaluate **all pre-defined aspects** for sentiment, assigning one of four possible scores to each aspect.
+
+Pre-defined Aspects (must evaluate ALL of these):
+- Actors & Characters
+- Plot & Narrative
+- Audiovisual Experience
+- Genre & Thematic Depth
+- Technical Specifications
+- Emotional & Entertainment Value
+- Cost-Effectiveness
+- Audience & Critical Reception
+- Bonus Content & Production Insights
+- Sociocultural Relevance
+
+Scoring Rules:
+- **1**: Positive sentiment (explicit praise or recommendation)
+- **-1**: Negative sentiment (explicit complaint or criticism)
+- **0**: Mixed sentiment (both positive and negative comments about the same aspect)
+- **Null**: Aspect is not mentioned at all in the review
+
+Critical Instructions:
+1. You MUST evaluate ALL 10 pre-defined aspects for EVERY review
+2. Do NOT omit any aspect, even if it's Null
+3. Do NOT add any explanation, reasoning, or summary text
+4. Do NOT invent aspects not in the pre-defined list
+5. Output ONLY in the exact format specified below
+
+Output Format:
+`Aspect1: Score; Aspect2: Score; ...; Aspect10: Score`
+
+Where "Score" is exactly one of: 1, -1, 0, or Null
+
+Input Review: "The acting was superb, but the plot felt predictable."
+Output: Actors & Characters: 1; Plot & Narrative: 1; Audiovisual Experience: Null; Genre & Thematic Depth: Null; Technical Specifications: Null; Emotional & Entertainment Value: Null; Cost-Effectiveness: Null; Audience & Critical Reception: Null; Bonus Content & Production Insights: Null; Sociocultural Relevance: Null
+
+Now, analyze the following review: "{review text}"

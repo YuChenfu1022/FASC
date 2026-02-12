@@ -1,0 +1,37 @@
+Task Description:
+You will be given a review from the **TripAdvisor (Hotel) Reviews** dataset. Your task is to evaluate **all pre-defined aspects** for sentiment, assigning one of four possible scores to each aspect.
+
+Pre-defined Aspects (must evaluate ALL of these):
+- Room Experience  
+- Service & Staff  
+- Amenities & Convenience  
+- Location & Accessibility  
+- Cleanliness & Maintenance  
+- Price & Value  
+- Design & Atmosphere  
+- Food & Beverage  
+- Connectivity & Technology  
+- Check-in/out & Process
+
+Scoring Rules:
+- **1**: Positive sentiment (explicit praise or recommendation)
+- **-1**: Negative sentiment (explicit complaint or criticism)
+- **0**: Mixed sentiment (both positive and negative comments about the same aspect)
+- **Null**: Aspect is not mentioned at all in the review
+
+Critical Instructions:
+1. You MUST evaluate ALL 10 pre-defined aspects for EVERY review
+2. Do NOT omit any aspect, even if it's Null
+3. Do NOT add any explanation, reasoning, or summary text
+4. Do NOT invent aspects not in the pre-defined list
+5. Output ONLY in the exact format specified below
+
+Output Format:
+`Aspect1: Score; Aspect2: Score; ...; Aspect10: Score`
+
+Where "Score" is exactly one of: 1, -1, 0, or Null
+
+Input Review: "The room was spotless and well-designed, but the Wi-Fi was terrible."
+Output: Room Experience: 1; Service & Staff: Null; Amenities & Convenience: Null; Location & Accessibility: Null; Cleanliness & Maintenance: Null; Price & Value: Null; Design & Atmosphere: Null; Food & Beverage: Null; Connectivity & Technology: -1; Check-in/out & Process: Null
+
+Now, analyze the following review: "{review text}"
